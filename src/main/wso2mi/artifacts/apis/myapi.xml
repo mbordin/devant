@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<api context="/myapi" name="myapi" xmlns="http://ws.apache.org/ns/synapse">
+    <resource methods="GET" uri-template="/">
+        <inSequence>
+        <dblookup  >
+        <connection>
+            <pool>
+                <driver>com.postger</driver>
+                <url>jdbc://kkkk:34567ccc</url>
+                <user>cccc</user>
+                <password>ccccc</password>
+                <property name="validationquery" value="" />
+            </pool>
+        </connection>
+    </dblookup></inSequence>
+        <faultSequence>
+        </faultSequence>
+    </resource>
+</api>
